@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Music Player</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-brands fa-spotify"></i>
+            <h2>Spotify</h2>
+        </div>
+
+        <ul class="menu">
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </li>
+
+            <li>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                Search
+            </li>
+
+            <li>
+                <i class="fa-solid fa-book"></i>
+                Library
+            </li>
+
+            <li>
+                <i class="fa-solid fa-heart"></i>
+                Favorites
+            </li>
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <div class="header">
+            <h1>Now Playing</h1>
+            <button class="premium-btn">
+                Upgrade
+            </button>
+        </div>
+
+        <!-- Music Card -->
+
+        <div class="music-card">
+
+            <img id="cover"
+            src="images/cover1.jpeg"
+            alt="Album Cover">
+
+            <h2 id="title">
+                Shape of You
+            </h2>
+
+            <p id="artist">
+                Ed Sheeran
+            </p>
+
+        </div>
+
+        <!-- Progress -->
+
+        <div class="progress-container">
+
+            <span id="currentTime">
+                0:00
+            </span>
+
+            <input
+            type="range"
+            id="progress"
+            value="0"
+            min="0"
+            max="100">
+
+            <span id="duration">
+                0:00
+            </span>
+
+        </div>
+
+        <!-- Controls -->
+
+        <div class="controls">
+
+            <button id="prev">
+                <i class="fa-solid fa-backward-step"></i>
+            </button>
+
+            <button id="play">
+                <i class="fa-solid fa-play"></i>
+            </button>
+
+            <button id="next">
+                <i class="fa-solid fa-forward-step"></i>
+            </button>
+
+        </div>
+
+        <!-- Volume -->
+
+        <div class="volume">
+
+            <i class="fa-solid fa-volume-high"></i>
+
+            <input
+            type="range"
+            id="volume"
+            min="0"
+            max="1"
+            step="0.01"
+            value="1">
+
+        </div>
+
+        <!-- Playlist -->
+
+        <div class="playlist">
+
+            <h2>Playlist</h2>
+
+            <ul id="playlist">
+
+                <li class="active-song">
+                    <img src="images/cover1.jpeg">
+
+                    <div>
+                        <h4>Believer</h4>
+                        <p>Imagine Dragons</p>
+                    </div>
+
+                    <span>3:34</span>
+                </li>
+
+                <li>
+                    <img src="images/cover2.jpeg">
+
+                    <div>
+                        <h4>Pasoori</h4>
+                        <p>Ali Sethi</p>
+                    </div>
+
+                    <span>4.36</span>
+                </li>
+
+                <li>
+                    <img src="images/cover3.jpeg">
+
+                    <div>
+                        <h4>Tum Hi Ho</h4>
+                        <p>Arijit Singh</p>
+                    </div>
+
+                    <span>4.27</span>
+                </li>
+
+                <li>
+                    <img src="images/cover4.jpeg">
+
+                    <div>
+                        <h4>Gehra Hua</h4>
+                        <p>Arijit Singh</p>
+                    </div>
+
+                    <span>6.03</span>
+                </li>
+
+                <li>
+                    <img src="images/cover5.jpeg">
+
+                    <div>
+                        <h4>Saiyaarar</h4>
+                        <p>vishal Mishra</p>
+                    </div>
+
+                    <span>3.03</span>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Audio -->
+<audio id="audio"></audio>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
